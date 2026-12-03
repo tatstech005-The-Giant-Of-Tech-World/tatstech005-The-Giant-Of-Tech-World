@@ -58,57 +58,66 @@ Here are some projects from my GitHub profile:
 
 ## 📊 GitHub Statistics
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <div align="center">
 
 <a href="https://github.com/tatstech005-The-Giant-Of-Tech-World">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tatstech005-The-Giant-Of-Tech-World&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tatstech005-The-Giant-Of-Tech-World&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" />
 </a>
+
 <a href="https://github.com/tatstech005-The-Giant-Of-Tech-World">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatstech005-The-Giant-Of-Tech-World&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1&langs_count=8" alt="Most used languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatstech005-The-Giant-Of-Tech-World&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1&langs_count=8" />
 </a>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=tatstech005-The-Giant-Of-Tech-World&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=tatstech005-The-Giant-Of-Tech-World&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
+
 
 ## 🐍 Contribution Snake
 
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/tatstech005-The-Giant-Of-Tech-World/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+
+<img
+  src="https://raw.githubusercontent.com/tatstech005-The-Giant-Of-Tech-World/output/github-contribution-grid-snake-dark.svg"
+  alt="Contribution Snake Animation"
+  width="100%"
+/>
+
 </div>
 
+
 ## 🤝 Connect With Me
+
+<h2 align="center">🤝 Connect With Me</h2>
 
 <div align="center">
 
 <a href="https://github.com/tatstech005-The-Giant-Of-Tech-World">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://tats-portfolio.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+
+<a href="https://tats-portfolio.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/" >
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+
+<a href="https://www.linkedin.com/in/h-m-taiyeb-ahsan-tuhin-730724387/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+
+<a href="mailto: tatstech266@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
 
-<p align="center">
-  <sub>Replace the LinkedIn and email links with your actual profile details before publishing.</sub>
-</p>
-
----
-
-<div align="center">
 
 ### ✨ “Code with purpose. Build with passion.”
 
