@@ -76,9 +76,11 @@ Here are some projects from my GitHub profile:
 ## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/tatstech005-The-Giant-Of-Tech-World/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-
+  <img
+    src="https://raw.githubusercontent.com/tatstech005-The-Giant-Of-Tech-World/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </div>
 
 ## 🤝 Connect With Me
