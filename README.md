@@ -39,6 +39,7 @@ I'm **Tuhin Khan**, a Computer Science & Engineering undergraduate at **American
 > **My approach:** Learn continuously. Build consistently. Improve every day.
 
 
+
 ## 🧰 Technology Stack
 
 <p align="center">
@@ -52,6 +53,9 @@ I'm **Tuhin Khan**, a Computer Science & Engineering undergraduate at **American
 **Also exploring:** SQL & databases · Machine Learning · Computer Vision · Pygame · DOM manipulation · LaTeX / IEEE research writing
 
 *The technologies above represent tools I have studied, used in projects, or am exploring. They are not intended to imply expert-level proficiency in every area.*
+
+
+
 
 ## 🚀 Featured Projects
 
@@ -67,7 +71,14 @@ Here are some projects from my GitHub profile:
 | [📝 Text Analyzer](https://github.com/tatstech005-The-Giant-Of-Tech-World/Text-Analyzer) | A text analysis tool built with JavaScript |
 
 
+
+
+
+
+
 ## 🌐 Beyond Code
+
+
 
 <div align="center">
 
@@ -80,24 +91,31 @@ Here are some projects from my GitHub profile:
 
 </div>
 
+
+
 I also work on digital business and product ideas. **Akidah Gadgets** is an e-commerce project featuring a product catalogue, order notifications, invoice generation, mobile financial payment options, and delivery tracking.
 
-## 📊 GitHub Statistics
+
+
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
 <a href="https://github.com/tatstech005-The-Giant-Of-Tech-World">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tatstech005-The-Giant-Of-Tech-World&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tatstech005-The-Giant-Of-Tech-World&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" />
 </a>
+
 <a href="https://github.com/tatstech005-The-Giant-Of-Tech-World">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatstech005-The-Giant-Of-Tech-World&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1&langs_count=8" alt="Most used languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatstech005-The-Giant-Of-Tech-World&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=CBD5E1&langs_count=8" />
 </a>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=tatstech005-The-Giant-Of-Tech-World&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=tatstech005-The-Giant-Of-Tech-World&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
+
+
 
 ## 🐍 Contribution Snake
 
