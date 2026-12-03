@@ -81,13 +81,11 @@ Here are some projects from my GitHub profile:
 ## 🐍 Contribution Snake
 
 
-<h2 align="center">🐍 Contribution Snake</h2>
-
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/tatstech005-The-Giant-Of-Tech-World/output/github-contribution-grid-snake-dark.svg"
-  alt="Contribution Snake Animation"
+  src="https://raw.githubusercontent.com/tatstech005-The-Giant-Of-Tech-World/tatstech005-The-Giant-Of-Tech-World/output/github-contribution-grid-snake-dark.svg"
+  alt="GitHub Contribution Snake"
   width="100%"
 />
 
